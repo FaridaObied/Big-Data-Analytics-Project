@@ -1,0 +1,7 @@
+metric,value,pct
+Total CPS records,14107713,100.0
+Matched records (AIOE_SCORE not null),7024587,49.79
+Unmatched records (incl. NIU children/NILF),7083126,50.21
+Records with valid OCC2010 matched to AIOE,7024587,99.987
+Unique valid OCC2010 codes,474,100.0
+Unique OCC2010 codes matched to AIOE,473,99.79

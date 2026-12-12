@@ -1,0 +1,28 @@
+variable,raw_dtype,total_rows,missing_count,missing_pct,findings
+YEAR,string,14107713,0,0.0,No nulls; verified against codebook
+SERIAL,string,14107713,0,0.0,No nulls; verified against codebook
+MONTH,string,14107713,0,0.0,Valid range 1-12; 0 invalid records
+HWTFINL,string,14107713,0,0.0,No nulls; verified against codebook
+CPSID,string,14107713,0,0.0,No nulls; verified against codebook
+ASECFLAG,string,14107713,12925384,91.6193,Only populated in March Basic Monthly samples (91.62% null)
+STATEFIP,string,14107713,0,0.0,No nulls; verified against codebook
+PERNUM,string,14107713,0,0.0,No nulls; verified against codebook
+WTFINL,string,14107713,0,0.0,No nulls; verified against codebook
+CPSIDP,string,14107713,0,0.0,No nulls; verified against codebook
+CPSIDV,string,14107713,0,0.0,No nulls; verified against codebook
+AGE,string,14107713,0,0.0,Valid range 0-85; 0 invalid records
+SEX,string,14107713,0,0.0,No nulls; verified against codebook
+RACE,string,14107713,0,0.0,No nulls; verified against codebook
+HISPAN,string,14107713,0,0.0,No nulls; verified against codebook
+EMPSTAT,string,14107713,0,0.0,No nulls; verified against codebook
+LABFORCE,string,14107713,0,0.0,No nulls; verified against codebook
+OCC2010,string,14107713,0,0.0,"7,082,212 NIU (9999) for non-workers/children"
+IND,string,14107713,0,0.0,No nulls; verified against codebook
+CLASSWKR,string,14107713,0,0.0,No nulls; verified against codebook
+AHRSWORKT,string,14107713,0,0.0,"7,687,039 NIU (999); 90 records > 168 hrs"
+EDUC,string,14107713,0,0.0,No nulls; verified against codebook
+EARNWT,string,14107713,0,0.0,No nulls; verified against codebook
+HOURWAGE,string,14107713,4044948,28.6719,Structural nulls in 2023-09..2026-10 + 999.99 NIU code
+PAIDHOUR,string,14107713,0,0.0,No nulls; verified against codebook
+EARNWEEK,string,14107713,4044948,28.6719,Structural nulls in 2023-09..2026-10 + 9999.99 NIU code
+ELIGORG,string,14107713,0,0.0,No nulls; verified against codebook
