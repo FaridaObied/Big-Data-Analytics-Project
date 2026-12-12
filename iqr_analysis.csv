@@ -1,0 +1,4 @@
+variable,valid_count,Q1,median,Q3,IQR,lower_bound,upper_bound,outlier_count,outlier_pct,mean_with_outliers,std_with_outliers,mean_without_outliers,std_without_outliers
+EARNWEEK_CLEAN,1074263,500.0,807.0,1346.15,846.15,-769.225,2615.375,62890,5.854,1016.2842,715.5837,901.594,564.7817
+AHRSWORKT_CLEAN,6420674,35.0,40.0,40.0,5.0,27.5,47.5,2110779,32.875,38.5627,13.0404,39.0294,3.558
+HOURWAGE_CLEAN,617185,12.0,16.0,22.0,10.0,-3.0,37.0,37528,6.081,18.8645,10.7055,16.8667,6.7948

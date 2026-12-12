@@ -1,0 +1,541 @@
+OCC2010,OCC2010_TITLE,SOC_2010,AI_EXPOSURE_SCORE,AIOE_MATCH_LEVEL
+10,Chief executives,11-1011,1.334246,exact_6digit
+20,General and operations managers,11-1021,0.5748773,exact_6digit
+30,Legislators,11-1031,0.95456165,minor_4digit
+40,Advertising and promotions managers,11-2011,1.294387,exact_6digit
+50,Marketing and sales managers,11-2020,1.290656,broad_5digit
+60,Public relations and fundraising managers,11-2031,1.293689,exact_6digit
+100,Administrative services managers,11-3011,0.7398278,exact_6digit
+110,Computer and information systems managers,11-3021,1.059853,exact_6digit
+120,Financial managers,11-3031,1.446232,exact_6digit
+135,Compensation and benefits managers,11-3111,1.298235,exact_6digit
+136,Human resources managers,11-3121,1.320417,exact_6digit
+137,Training and development managers,11-3131,1.284423,exact_6digit
+140,Industrial production managers,11-3051,0.5086878,exact_6digit
+150,Purchasing managers,11-3061,1.423426,exact_6digit
+160,"Transportation, storage, and distribution managers",11-3071,0.8907923,exact_6digit
+205,"Farmers, ranchers, and other agricultural managers",11-9013,-0.1443684,exact_6digit
+220,Construction managers,11-9021,1.029139,exact_6digit
+230,Education administrators,11-9030,0.925523375,broad_5digit
+300,Architectural and engineering managers,11-9041,0.8370105,exact_6digit
+310,Food service managers,11-9051,-0.1213112,exact_6digit
+325,Funeral service managers,11-9061,0.3719018,exact_6digit
+330,Gaming managers,11-9071,0.8299207,exact_6digit
+340,Lodging managers,11-9081,0.4021726,exact_6digit
+350,Medical and health services managers,11-9111,1.260259,exact_6digit
+360,Natural sciences managers,11-9121,1.327906,exact_6digit
+400,Postmasters and mail superintendents,11-9131,0.8233757,exact_6digit
+410,"Property, real estate, and community association managers",11-9141,1.215396,exact_6digit
+420,Social and community service managers,11-9151,1.156153,exact_6digit
+425,Emergency management directors,11-9161,1.030768,exact_6digit
+430,"Managers, all other",11-9199,0.9646872,exact_6digit
+500,"Agents and business managers of artists, performers, and athletes",13-1011,1.068559,exact_6digit
+510,"Buyers and purchasing agents, farm products",13-1021,0.7687054,exact_6digit
+520,"Wholesale and retail buyers, except farm products",13-1022,0.8188258,exact_6digit
+530,"Purchasing agents, except wholesale, retail, and farm products",13-1023,1.509181,exact_6digit
+540,"Claims adjusters, appraisers, examiners, and investigators",13-1030,0.96875975,broad_5digit
+565,Compliance officers,13-1041,0.6981205,exact_6digit
+600,Cost estimators,13-1051,1.367669,exact_6digit
+630,Human resources workers,13-1070,0.7531605,broad_5digit
+640,"Compensation, benefits, and job analysis specialists",13-1141,1.440985,exact_6digit
+650,Training and development specialists,13-1151,1.198409,exact_6digit
+700,Logisticians,13-1081,1.297303,exact_6digit
+710,Management analysts,13-1111,1.432417,exact_6digit
+725,"Meeting, convention, and event planners",13-1121,0.3740207,exact_6digit
+726,Fundraisers,13-1131,1.242567,exact_6digit
+735,Market research analysts and marketing specialists,13-1161,1.426757,exact_6digit
+740,"Business operations specialists, all other",13-1199,1.047687,exact_6digit
+800,Accountants and auditors,13-2011,1.481956,exact_6digit
+810,Appraisers and assessors of real estate,13-2021,0.8413203,exact_6digit
+820,Budget analysts,13-2031,1.502988,exact_6digit
+830,Credit analysts,13-2041,1.345268,exact_6digit
+840,Financial analysts,13-2051,1.380615,exact_6digit
+850,Personal financial advisors,13-2052,1.400749,exact_6digit
+860,Insurance underwriters,13-2053,1.326652,exact_6digit
+900,Financial examiners,13-2061,1.526064,exact_6digit
+910,Credit counselors and loan officers,13-2070,1.38556,broad_5digit
+930,"Tax examiners and collectors, and revenue agents",13-2081,1.36682,exact_6digit
+940,Tax preparers,13-2082,1.29371,exact_6digit
+950,"Financial specialists, all other",13-2099,1.361362,exact_6digit
+1005,Computer and information research scientists,15-1111,1.154269,exact_6digit
+1006,Computer systems analysts,15-1121,1.19815,exact_6digit
+1007,Information security analysts,15-1122,1.250146,exact_6digit
+1010,Computer programmers,15-1131,1.271506,exact_6digit
+1020,"Software developers, applications and systems software",15-113X,1.2113,broad_5digit
+1030,Web developers,15-1134,1.089463,exact_6digit
+1050,Computer support specialists,15-1150,0.5427018,broad_5digit
+1060,Database administrators,15-1141,1.284863,exact_6digit
+1105,Network and computer systems administrators,15-1142,0.7895315,exact_6digit
+1106,Computer network architects ,15-1143,0.5803306,exact_6digit
+1107,"Computer occupations, all other",15-1199,1.232705,exact_6digit
+1200,Actuaries,15-2011,1.516474,exact_6digit
+1210,Mathematicians,15-2021,1.472319,exact_6digit
+1220,Operations research analysts,15-2031,1.40002,exact_6digit
+1230,Statisticians,15-2041,1.382724,exact_6digit
+1240,Miscellaneous mathematical science occupations,15-2090,0.7559803,broad_5digit
+1300,"Architects, except naval",17-1010,1.040765,broad_5digit
+1310,"Surveyors, cartographers, and photogrammetrists",17-1020,0.48152925,broad_5digit
+1320,Aerospace engineers,17-2011,1.338738,exact_6digit
+1330,Agricultural engineers,17-2021,0.9409636,exact_6digit
+1340,Biomedical engineers,17-2031,0.9874239,exact_6digit
+1350,Chemical engineers,17-2041,1.341336,exact_6digit
+1360,Civil engineers,17-2051,1.282867,exact_6digit
+1400,Computer hardware engineers,17-2061,1.141812,exact_6digit
+1410,Electrical and electronics engineers,17-2070,0.8960914,broad_5digit
+1420,Environmental engineers,17-2081,1.343561,exact_6digit
+1430,"Industrial engineers, including health and safety",17-2110,1.06638175,broad_5digit
+1440,Marine engineers and naval architects,17-2121,0.5472173,exact_6digit
+1450,Materials engineers,17-2131,1.037278,exact_6digit
+1460,Mechanical engineers,17-2141,1.004709,exact_6digit
+1500,"Mining and geological engineers, including mining safety engineers",17-2151,1.34695,exact_6digit
+1510,Nuclear engineers,17-2161,1.303009,exact_6digit
+1520,Petroleum engineers,17-2171,1.247779,exact_6digit
+1530,"Engineers, all other",17-2199,0.787566,exact_6digit
+1540,Drafters,17-3010,0.8915218666666666,broad_5digit
+1550,"Engineering technicians, except drafters",17-3020,0.262512625,broad_5digit
+1560,Surveying and mapping technicians,17-3031,0.0852324,exact_6digit
+1600,Agricultural and food scientists,19-1010,0.8225950333333335,broad_5digit
+1610,Biological scientists,19-1020,0.752081,exact_6digit
+1640,Conservation scientists and foresters,19-1030,-0.05767484999999999,broad_5digit
+1650,Medical scientists,19-1040,1.3581075,broad_5digit
+1660,"Life scientists, all other",19-1099,0.7291779416666667,minor_4digit
+1700,Astronomers and physicists,19-2010,1.3597365,broad_5digit
+1710,Atmospheric and space scientists,19-2021,1.373917,exact_6digit
+1720,Chemists and materials scientists,19-2030,0.76694105,broad_5digit
+1740,Environmental scientists and geoscientists,19-2040,0.7896560666666668,broad_5digit
+1760,"Physical scientists, all other",19-2099,1.140157,exact_6digit
+1800,Economists,19-3011,1.403764,exact_6digit
+1815,Survey researchers,19-3022,1.42653,exact_6digit
+1820,Psychologists,19-3030,1.4162299999999999,broad_5digit
+1830,Sociologists,19-3041,1.411125,exact_6digit
+1840,Urban and regional planners,19-3051,1.227516,exact_6digit
+1860,Miscellaneous social scientists and related workers,19-3090,1.1957393,broad_5digit
+1900,Agricultural and food science technicians,19-4011,0.095719,exact_6digit
+1910,Biological technicians,19-4021,0.3012355,exact_6digit
+1920,Chemical technicians,19-4031,0.0628057,exact_6digit
+1930,Geological and petroleum technicians,19-4041,0.0832659,exact_6digit
+1940,Nuclear technicians,19-4051,0.1696743,exact_6digit
+1950,Social science research assistants,19-4061,1.204652,exact_6digit
+1965,"Miscellaneous life, physical, and social science technicians",19-4090,0.009965450000000002,broad_5digit
+2000,Counselors,21-1010,1.04341902,broad_5digit
+2010,Social workers,21-1020,0.9431171666666666,broad_5digit
+2015,Probation officers and correctional treatment specialists,21-1092,0.5272448,exact_6digit
+2016,Social and human service assistants,21-1093,0.4652255,exact_6digit
+2025,"Miscellaneous community and social service specialists, including health educators and community health workers",21-109X,0.43031279999999994,broad_5digit
+2040,Clergy,21-2011,1.282559,exact_6digit
+2050,"Directors, religious activities and education",21-2021,1.210922,exact_6digit
+2060,"Religious workers, all other",21-2099,1.2467405,minor_4digit
+2100,Lawyers,23-1011,1.328783,exact_6digit
+2105,Judicial law clerks,23-1012,1.462973,exact_6digit
+2110,"Judges, magistrates, and other judicial workers",23-1020,1.434267,broad_5digit
+2145,Paralegals and legal assistants,23-2011,1.292055,exact_6digit
+2160,Miscellaneous legal support workers,23-2090,1.0576,broad_5digit
+2200,Postsecondary teachers,25-1000,1.2240892043478262,minor_4digit
+2300,Preschool and kindergarten teachers,25-2010,0.19752095,broad_5digit
+2310,Elementary and middle school teachers,25-2020,0.8977710666666668,broad_5digit
+2320,Secondary school teachers,25-2030,0.78238775,broad_5digit
+2330,Special education teachers,25-2050,0.5404701199999999,broad_5digit
+2340,Other teachers and instructors,25-3000,1.0668776666666666,minor_4digit
+2400,"Archivists, curators, and museum technicians",25-4010,0.44067176666666663,broad_5digit
+2430,Librarians,25-4021,1.037039,exact_6digit
+2440,Library technicians,25-4031,0.037965,exact_6digit
+2540,Teacher assistants,25-9041,0.4516636,exact_6digit
+2550,"Other education, training, and library workers",25-90XX,0.7661979749999999,minor_4digit
+2600,Artists and related workers,27-1010,0.05744922499999999,broad_5digit
+2630,Designers,27-1020,0.2799111714285714,broad_5digit
+2700,Actors,27-2011,0.1590935,exact_6digit
+2710,Producers and directors,27-2012,0.9388108,exact_6digit
+2720,"Athletes, coaches, umpires, and related workers",27-2020,-0.5766769666666667,broad_5digit
+2740,Dancers and choreographers,27-2030,-2.1227635,broad_5digit
+2750,"Musicians, singers, and related workers",27-2040,0.43947915000000004,broad_5digit
+2760,"Entertainers and performers, sports and related workers, all other",27-2099,-0.44429947777777784,minor_4digit
+2800,Announcers,27-3010,0.7572106000000001,broad_5digit
+2810,"News analysts, reporters and correspondents",27-3020,1.175098,broad_5digit
+2825,Public relations specialists,27-3031,1.284927,exact_6digit
+2830,Editors,27-3041,1.128221,exact_6digit
+2840,Technical writers,27-3042,1.184001,exact_6digit
+2850,Writers and authors,27-3043,0.9879274,exact_6digit
+2860,Miscellaneous media and communication workers,27-3090,1.111319,broad_5digit
+2900,Broadcast and sound engineering technicians and radio operators,27-4010,0.37703060000000005,broad_5digit
+2910,Photographers,27-4021,-0.1680973,exact_6digit
+2920,"Television, video, and motion picture camera operators and editors",27-4030,0.26935305,broad_5digit
+2960,"Media and communication equipment workers, all other",27-4099,0.2683901714285715,minor_4digit
+3000,Chiropractors,29-1011,-0.1911757,exact_6digit
+3010,Dentists,29-1020,-0.10369352500000001,broad_5digit
+3030,Dietitians and nutritionists,29-1031,1.342809,exact_6digit
+3040,Optometrists,29-1041,0.5040194,exact_6digit
+3050,Pharmacists,29-1051,0.6058705,exact_6digit
+3060,Physicians and surgeons,29-1060,0.7073049,broad_5digit
+3110,Physician assistants,29-1071,0.1059147,exact_6digit
+3120,Podiatrists,29-1081,0.6279185,exact_6digit
+3140,Audiologists,29-1181,0.6329063,exact_6digit
+3150,Occupational therapists,29-1122,0.1151615,exact_6digit
+3160,Physical therapists,29-1123,-0.3581922,exact_6digit
+3200,Radiation therapists,29-1124,-0.2189393,exact_6digit
+3210,Recreational therapists,29-1125,0.2190109,exact_6digit
+3220,Respiratory therapists,29-1126,-0.1880507,exact_6digit
+3230,Speech-language pathologists,29-1127,1.146267,exact_6digit
+3235,Exercise physiologists,29-1128,-0.0331901,exact_6digit
+3245,"Therapists, all other",29-1129,0.09743815714285713,broad_5digit
+3250,Veterinarians,29-1131,-0.0749958,exact_6digit
+3255,Registered nurses,29-1141,0.2294097,exact_6digit
+3256,Nurse anesthetists,29-1151,0.2413191,exact_6digit
+3257,Nurse midwives,29-1161,0.1966265,exact_6digit
+3258,Nurse practitioners,29-1171,0.1900572,exact_6digit
+3260,"Health diagnosing and treating practitioners, all other",29-1199,0.7109566,exact_6digit
+3300,Clinical laboratory technologists and technicians,29-2010,0.07723760000000002,broad_5digit
+3310,Dental hygienists,29-2021,-0.416508,exact_6digit
+3320,Diagnostic related technologists and technicians,29-2030,-0.17962908,broad_5digit
+3400,Emergency medical technicians and paramedics,29-2041,-0.6863446,exact_6digit
+3420,Health practitioner support technologists and technicians,29-2050,-0.17314711428571425,broad_5digit
+3500,Licensed practical and licensed vocational nurses,29-2061,-0.5137373,exact_6digit
+3510,Medical records and health information technicians,29-2071,0.5738765,exact_6digit
+3520,"Opticians, dispensing",29-2081,0.1013966,exact_6digit
+3535,Miscellaneous health technologists and technicians,29-2090,0.11587276666666667,broad_5digit
+3540,Other healthcare practitioners and technical occupations,29-9000,0.53214224,minor_4digit
+3600,"Nursing, psychiatric, and home health aides",31-1010,-0.93119005,broad_5digit
+3610,Occupational therapy assistants and aides,31-2010,-0.5444042,broad_5digit
+3620,Physical therapist assistants and aides,31-2020,-0.70659,broad_5digit
+3630,Massage therapists,31-9011,-1.410233,exact_6digit
+3640,Dental assistants,31-9091,-0.5268759,exact_6digit
+3645,Medical assistants,31-9092,0.1497917,exact_6digit
+3646,Medical transcriptionists,31-9094,1.06259,exact_6digit
+3647,Pharmacy aides,31-9095,-0.1552654,exact_6digit
+3648,Veterinary assistants and laboratory animal caretakers,31-9096,-0.7735824,exact_6digit
+3649,Phlebotomists,31-9097,-0.2778475,exact_6digit
+3655,"Healthcare support workers, all other, including medical equipment preparers",31-909X,-0.135755825,broad_5digit
+3700,First-line supervisors of correctional officers,33-1011,-0.5584278,exact_6digit
+3710,First-line supervisors of police and detectives,33-1012,-0.1923298,exact_6digit
+3720,First-line supervisors of fire fighting and prevention workers,33-1021,-0.593021,exact_6digit
+3730,"First-line supervisors of protective service workers, all other",33-1099,-0.4479262,minor_4digit
+3740,Firefighters,33-2011,-1.320232,exact_6digit
+3750,Fire inspectors,33-2020,-0.07580985000000001,broad_5digit
+3800,"Bailiffs, correctional officers, and jailers",33-3010,-0.6989274,broad_5digit
+3820,Detectives and criminal investigators,33-3021,0.2257696,exact_6digit
+3830,Fish and game wardens,33-3031,-0.4585168,exact_6digit
+3840,Parking enforcement workers,33-3041,-0.6239931,exact_6digit
+3850,Police and sheriff's patrol officers,33-3051,-0.6681123,exact_6digit
+3860,Transit and railroad police,33-3052,-0.8205515,exact_6digit
+3900,Animal control workers,33-9011,-0.5946321,exact_6digit
+3910,Private detectives and investigators,33-9021,0.7483108,exact_6digit
+3930,Security guards and gaming surveillance officers,33-9030,0.1687756,broad_5digit
+3940,Crossing guards,33-9091,-0.5699511,exact_6digit
+3945,Transportation security screeners,33-9093,-0.5068558,exact_6digit
+3955,"Lifeguards and other recreational, and all other protective service workers",33-909X,-0.36805915,broad_5digit
+4000,Chefs and head cooks,35-1011,-0.2676433,exact_6digit
+4010,First-line supervisors of food preparation and serving workers,35-1012,-0.2575492,exact_6digit
+4020,Cooks,35-2010,-0.6942435,broad_5digit
+4030,Food preparation workers,35-2021,-1.226416,exact_6digit
+4040,Bartenders,35-3011,-0.6159883,exact_6digit
+4050,"Combined food preparation and serving workers, including fast food",35-3021,-0.5305266,exact_6digit
+4060,"Counter attendants, cafeteria, food concession, and coffee shop",35-3022,-0.4850956,exact_6digit
+4110,Waiters and waitresses,35-3031,-0.9481003,exact_6digit
+4120,"Food servers, nonrestaurant",35-3041,-0.7270206,exact_6digit
+4130,Dining room and cafeteria attendants and bartender helpers,35-9011,-1.927078,exact_6digit
+4140,Dishwashers,35-9021,-1.738612,exact_6digit
+4150,"Hosts and hostesses, restaurant, lounge, and coffee shop",35-9031,-0.0565477,exact_6digit
+4160,"Food preparation and serving related workers, all other",35-9099,-1.2407459,minor_4digit
+4200,First-line supervisors of housekeeping and janitorial workers,37-1011,-0.5854128,exact_6digit
+4210,"First-line supervisors of landscaping, lawn service, and groundskeeping workers",37-1012,-0.5548871,exact_6digit
+4220,Janitors and building cleaners,37-201X,-1.458429,broad_5digit
+4230,Maids and housekeeping cleaners,37-2012,-1.480657,exact_6digit
+4240,Pest control workers,37-2021,-0.7255374,exact_6digit
+4250,Grounds maintenance workers,37-3010,-1.478707166666667,broad_5digit
+4300,First-line supervisors of gaming workers,39-1010,0.4955934,broad_5digit
+4320,First-line supervisors of personal service workers,39-1021,0.4303075,exact_6digit
+4340,Animal trainers,39-2011,-0.9167759,exact_6digit
+4350,Nonfarm animal caretakers,39-2021,-0.8890408,exact_6digit
+4400,Gaming services workers,39-3010,0.2629292,broad_5digit
+4410,Motion picture projectionists,39-3021,-0.3786598,exact_6digit
+4420,"Ushers, lobby attendants, and ticket takers",39-3031,-0.2420959,exact_6digit
+4430,Miscellaneous entertainment attendants and related workers,39-3090,-0.4411379,broad_5digit
+4460,Embalmers and funeral attendants,39-40XX,-0.48868739999999994,minor_4digit
+4465,"Morticians, undertakers, and funeral directors",39-4031,-0.1903759,exact_6digit
+4500,Barbers,39-5011,-0.7294621,exact_6digit
+4510,"Hairdressers, hairstylists, and cosmetologists",39-5012,-0.6824517,exact_6digit
+4520,Miscellaneous personal appearance workers,39-5090,-0.39857800000000004,broad_5digit
+4530,"Baggage porters, bellhops, and concierges",39-6010,-0.20809149999999993,broad_5digit
+4540,Tour and travel guides,39-7010,0.48273944999999996,broad_5digit
+4600,Childcare workers,39-9011,-0.3834794,exact_6digit
+4610,Personal care aides,39-9021,-0.5737774,exact_6digit
+4620,Recreation and fitness workers,39-9030,-1.1780317,broad_5digit
+4640,Residential advisors,39-9041,0.4746119,exact_6digit
+4650,"Personal care and service workers, all other ",39-9099,-0.56774166,minor_4digit
+4700,First-line supervisors of retail sales workers,41-1011,0.0191826,exact_6digit
+4710,First-line supervisors of non-retail sales workers,41-1012,1.316195,exact_6digit
+4720,Cashiers,41-2010,-0.14909065,broad_5digit
+4740,Counter and rental clerks,41-2021,0.0784367,exact_6digit
+4750,Parts salespersons,41-2022,-0.1184909,exact_6digit
+4760,Retail salespersons,41-2031,0.0873069,exact_6digit
+4800,Advertising sales agents,41-3011,1.162588,exact_6digit
+4810,Insurance sales agents,41-3021,1.341258,exact_6digit
+4820,"Securities, commodities, and financial services sales agents",41-3031,1.256298,exact_6digit
+4830,Travel agents,41-3041,1.133598,exact_6digit
+4840,"Sales representatives, services, all other",41-3099,1.302674,exact_6digit
+4850,"Sales representatives, wholesale and manufacturing",41-4010,0.8568333,broad_5digit
+4900,"Models, demonstrators, and product promoters",41-9010,-0.49922789999999995,broad_5digit
+4920,Real estate brokers and sales agents,41-9020,1.00731275,broad_5digit
+4930,Sales engineers,41-9031,1.145416,exact_6digit
+4940,Telemarketers,41-9041,1.118129,exact_6digit
+4950,"Door-to-door sales workers, news and street vendors, and related workers",41-9091,1.107101,exact_6digit
+4965,"Sales and related workers, all other",41-9099,1.107101,broad_5digit
+5000,First-line supervisors of office and administrative support workers,43-1011,1.038688,exact_6digit
+5010,"Switchboard operators, including answering service",43-2011,0.9832644,exact_6digit
+5020,Telephone operators,43-2021,1.019712,exact_6digit
+5030,"Communications equipment operators, all other",43-2099,1.0014882,minor_4digit
+5100,Bill and account collectors,43-3011,1.271991,exact_6digit
+5110,Billing and posting clerks ,43-3021,1.333455,exact_6digit
+5120,"Bookkeeping, accounting, and auditing clerks",43-3031,1.039749,exact_6digit
+5130,Gaming cage workers,43-3041,0.4026518,exact_6digit
+5140,Payroll and timekeeping clerks,43-3051,1.257632,exact_6digit
+5150,Procurement clerks,43-3061,1.487838,exact_6digit
+5160,Tellers,43-3071,0.4727723,exact_6digit
+5165,"Financial clerks, all other",43-3099,1.0380127285714287,minor_4digit
+5200,Brokerage clerks,43-4011,1.144877,exact_6digit
+5210,Correspondence clerks,43-4021,1.149758,exact_6digit
+5220,"Court, municipal, and license clerks",43-4031,1.166267,exact_6digit
+5230,"Credit authorizers, checkers, and clerks",43-4041,1.440296,exact_6digit
+5240,Customer service representatives,43-4051,0.9562519,exact_6digit
+5250,"Eligibility interviewers, government programs",43-4061,1.226286,exact_6digit
+5260,File clerks,43-4071,0.2839743,exact_6digit
+5300,"Hotel, motel, and resort desk clerks",43-4081,0.6063127,exact_6digit
+5310,"Interviewers, except eligibility and loan",43-4111,1.297031,exact_6digit
+5320,"Library assistants, clerical",43-4121,0.2038919,exact_6digit
+5330,Loan interviewers and clerks,43-4131,1.364395,exact_6digit
+5340,New accounts clerks,43-4141,1.174998,exact_6digit
+5350,Order clerks,43-4151,0.8388861,exact_6digit
+5360,"Human resources assistants, except payroll and timekeeping",43-4161,1.353098,exact_6digit
+5400,Receptionists and information clerks,43-4171,1.013186,exact_6digit
+5410,Reservation and transportation ticket agents and travel clerks,43-4181,0.227312,exact_6digit
+5420,"Information and record clerks, all other",43-4199,0.9340997500000001,minor_4digit
+5500,Cargo and freight agents,43-5011,1.405415,exact_6digit
+5510,Couriers and messengers,43-5021,-0.9591126,exact_6digit
+5520,Dispatchers,43-5030,1.0709841,broad_5digit
+5530,"Meter readers, utilities",43-5041,-0.9723772,exact_6digit
+5540,Postal service clerks,43-5051,-0.5186997,exact_6digit
+5550,Postal service mail carriers,43-5052,-1.064715,exact_6digit
+5560,"Postal service mail sorters, processors, and processing machine operators",43-5053,-1.185001,exact_6digit
+5600,"Production, planning, and expediting clerks",43-5061,0.6999103,exact_6digit
+5610,"Shipping, receiving, and traffic clerks",43-5071,-0.7463213,exact_6digit
+5620,Stock clerks and order fillers,43-5081,-0.7892948,exact_6digit
+5630,"Weighers, measurers, checkers, and samplers, recordkeeping",43-5111,-0.1860789,exact_6digit
+5700,Secretaries and administrative assistants,43-6010,1.1028054999999999,broad_5digit
+5800,Computer operators,43-9011,0.7040519,exact_6digit
+5810,Data entry keyers,43-9021,0.3108081,exact_6digit
+5820,Word processors and typists,43-9022,0.6219606,exact_6digit
+5830,Desktop publishers,43-9031,0.3437743,exact_6digit
+5840,Insurance claims and policy processing clerks,43-9041,1.240201,exact_6digit
+5850,"Mail clerks and mail machine operators, except postal service",43-9051,-0.8184676,exact_6digit
+5860,"Office clerks, general",43-9061,0.9888986,exact_6digit
+5900,"Office machine operators, except computer",43-9071,-0.5171404,exact_6digit
+5910,Proofreaders and copy markers,43-9081,1.288375,exact_6digit
+5920,Statistical assistants,43-9111,1.389965,exact_6digit
+5940,"Office and administrative support workers, all other",43-9199,1.389965,minor_4digit
+6005,"First-line supervisors of farming, fishing, and forestry workers",45-1011,-0.4791843,exact_6digit
+6010,Agricultural inspectors,45-2011,0.1704867,exact_6digit
+6020,Animal breeders,45-2021,-1.044292,exact_6digit
+6040,"Graders and sorters, agricultural products",45-2041,-1.370968,exact_6digit
+6050,Miscellaneous agricultural workers ,45-2090,-1.284979,broad_5digit
+6100,Fishers and related fishing workers,45-3011,-1.513249,exact_6digit
+6110,Hunters and trappers,45-3021,-1.304797,exact_6digit
+6120,Forest and conservation workers,45-4011,-1.064205,exact_6digit
+6130,Logging workers,45-4020,-1.0919798333333333,broad_5digit
+6200,First-line supervisors of construction trades and extraction workers,47-1011,-0.3054048,exact_6digit
+6210,Boilermakers,47-2011,-1.097532,exact_6digit
+6220,"Brickmasons, blockmasons, and stonemasons",47-2020,-1.7345495,broad_5digit
+6230,Carpenters,47-2031,-1.323631,exact_6digit
+6240,"Carpet, floor, and tile installers and finishers",47-2040,-1.45993825,broad_5digit
+6250,"Cement masons, concrete finishers, and terrazzo workers",47-2050,-1.776736,broad_5digit
+6260,Construction laborers,47-2061,-1.622988,exact_6digit
+6300,"Paving, surfacing, and tamping equipment operators",47-2071,-1.184739,exact_6digit
+6310,Pile-driver operators,47-2072,-1.220009,exact_6digit
+6320,Operating engineers and other construction equipment operators,47-2073,-0.8815078,exact_6digit
+6330,"Drywall installers, ceiling tile installers, and tapers",47-2080,-1.5943725,broad_5digit
+6355,Electricians,47-2111,-0.7796905,exact_6digit
+6360,Glaziers,47-2121,-1.388901,exact_6digit
+6400,Insulation workers,47-2130,-1.4436935000000002,broad_5digit
+6420,"Painters, construction and maintenance",47-2141,-1.58799,exact_6digit
+6430,Paperhangers,47-2142,-1.72753,exact_6digit
+6440,"Pipelayers, plumbers, pipefitters, and steamfitters",47-2150,-1.1734149999999999,broad_5digit
+6460,Plasterers and stucco masons,47-2161,-1.755588,exact_6digit
+6500,Reinforcing iron and rebar workers,47-2171,-1.970997,exact_6digit
+6515,Roofers,47-2181,-1.752941,exact_6digit
+6520,Sheet metal workers,47-2211,-1.174972,exact_6digit
+6530,Structural iron and steel workers,47-2221,-1.780065,exact_6digit
+6540,Solar photovoltaic installers,47-2231,-0.9441692,exact_6digit
+6600,"Helpers, construction trades",47-3010,-1.7494006666666666,broad_5digit
+6660,Construction and building inspectors,47-4011,0.2860245,exact_6digit
+6700,Elevator installers and repairers,47-4021,-0.8604742,exact_6digit
+6710,Fence erectors,47-4031,-1.902113,exact_6digit
+6720,Hazardous materials removal workers,47-4041,-0.6887439,exact_6digit
+6730,Highway maintenance workers,47-4051,-1.27909,exact_6digit
+6740,Rail-track laying and maintenance equipment operators,47-4061,-1.39906,exact_6digit
+6750,Septic tank servicers and sewer pipe cleaners,47-4071,-1.210591,exact_6digit
+6765,Miscellaneous construction and related workers,47-4090,-0.92778715,broad_5digit
+6800,"Derrick, rotary drill, and service unit operators, oil, gas, and mining",47-5010,-1.0535502,broad_5digit
+6820,"Earth drillers, except oil and gas",47-5021,-0.7018391,exact_6digit
+6830,"Explosives workers, ordnance handling experts, and blasters",47-5031,-0.773027,exact_6digit
+6840,Mining machine operators,47-5040,-1.1829585,broad_5digit
+6910,"Roof bolters, mining",47-5061,-1.618518,exact_6digit
+6920,"Roustabouts, oil and gas",47-5071,-1.518977,exact_6digit
+6930,Helpers--extraction workers,47-5081,-1.543154,exact_6digit
+6940,Other extraction workers,47-50XX,-1.2223251545454543,minor_4digit
+7000,"First-line supervisors of mechanics, installers, and repairers",49-1011,-0.0205169,exact_6digit
+7010,"Computer, automated teller, and office machine repairers",49-2011,-0.3458247,exact_6digit
+7020,Radio and telecommunications equipment installers and repairers,49-2020,-0.7432931,broad_5digit
+7030,Avionics technicians,49-2091,-0.1728535,exact_6digit
+7040,"Electric motor, power tool, and related repairers",49-2092,-0.8106341,exact_6digit
+7050,"Electrical and electronics installers and repairers, transportation equipment",49-2093,-0.8303875,exact_6digit
+7100,"Electrical and electronics repairers, industrial and utility",49-209X,-0.610608875,broad_5digit
+7110,"Electronic equipment installers and repairers, motor vehicles",49-2096,-0.7915968,exact_6digit
+7120,Electronic home entertainment equipment installers and repairers,49-2097,-0.571284,exact_6digit
+7130,Security and fire alarm systems installers,49-2098,-0.6926484,exact_6digit
+7140,Aircraft mechanics and service technicians,49-3011,-0.6551197,exact_6digit
+7150,Automotive body and related repairers,49-3021,-1.180589,exact_6digit
+7160,Automotive glass installers and repairers,49-3022,-1.202285,exact_6digit
+7200,Automotive service technicians and mechanics,49-3023,-0.9547055,exact_6digit
+7210,Bus and truck mechanics and diesel engine specialists,49-3031,-1.010472,exact_6digit
+7220,Heavy vehicle and mobile equipment service technicians and mechanics,49-3040,-1.2749823333333334,broad_5digit
+7240,Small engine mechanics,49-3050,-0.848074,broad_5digit
+7260,"Miscellaneous vehicle and mobile equipment mechanics, installers, and repairers",49-3090,-1.1325786666666666,broad_5digit
+7300,Control and valve installers and repairers,49-9010,-1.07192165,broad_5digit
+7315,"Heating, air conditioning, and refrigeration mechanics and installers",49-9021,-0.8491117,exact_6digit
+7320,Home appliance repairers,49-9031,-0.9703799,exact_6digit
+7330,Industrial and refractory machinery mechanics,49-904X,-1.15256855,broad_5digit
+7340,"Maintenance and repair workers, general",49-9071,-1.014408,exact_6digit
+7350,"Maintenance workers, machinery",49-9043,-0.9735492,exact_6digit
+7360,Millwrights,49-9044,-1.266085,exact_6digit
+7410,Electrical power-line installers and repairers,49-9051,-1.081398,exact_6digit
+7420,Telecommunications line installers and repairers,49-9052,-1.083883,exact_6digit
+7430,Precision instrument and equipment repairers,49-9060,-0.241317075,broad_5digit
+7440,Wind turbine service technicians,49-9081,-0.9709935,exact_6digit
+7510,"Coin, vending, and amusement machine servicers and repairers",49-9091,-0.7233995,exact_6digit
+7520,Commercial divers,49-9092,-1.102728,exact_6digit
+7540,Locksmiths and safe repairers,49-9094,-0.8657498,exact_6digit
+7550,Manufactured building and mobile home installers,49-9095,-1.414062,exact_6digit
+7560,Riggers,49-9096,-1.221519,exact_6digit
+7600,Signal and track switch repairers,49-9097,-0.858221,exact_6digit
+7610,"Helpers--installation, maintenance, and repair workers ",49-9098,-1.346555,exact_6digit
+7630,"Other installation, maintenance, and repair workers",49-909X,-1.0550169333333332,broad_5digit
+7700,First-line supervisors of production and operating workers,51-1011,-0.0845282,exact_6digit
+7710,"Aircraft structure, surfaces, rigging, and systems assemblers",51-2011,-0.8684706,exact_6digit
+7720,"Electrical, electronics, and electromechanical assemblers",51-2020,-0.6505268333333333,broad_5digit
+7730,Engine and other machine assemblers,51-2031,-0.9561453,exact_6digit
+7740,Structural metal fabricators and fitters,51-2041,-1.076307,exact_6digit
+7750,Miscellaneous assemblers and fabricators,51-2090,-0.7674464,broad_5digit
+7800,Bakers,51-3011,-0.3852989,exact_6digit
+7810,"Butchers and other meat, poultry, and fish processing workers",51-3020,-1.3037634666666666,broad_5digit
+7830,"Food and tobacco roasting, baking, and drying machine operators and tenders",51-3091,-0.758859,exact_6digit
+7840,Food batchmakers,51-3092,-0.3791114,exact_6digit
+7850,Food cooking machine operators and tenders,51-3093,-0.5559894,exact_6digit
+7855,"Food processing workers, all other",51-3099,-0.5646532666666667,broad_5digit
+7900,Computer control programmers and operators,51-4010,-0.34896340000000003,broad_5digit
+7920,"Extruding and drawing machine setters, operators, and tenders, metal and plastic",51-4021,-1.234352,exact_6digit
+7930,"Forging machine setters, operators, and tenders, metal and plastic",51-4022,-0.8046677,exact_6digit
+7940,"Rolling machine setters, operators, and tenders, metal and plastic",51-4023,-1.08921,exact_6digit
+7950,"Cutting, punching, and press machine setters, operators, and tenders, metal and plastic",51-4031,-1.036569,exact_6digit
+7960,"Drilling and boring machine tool setters, operators, and tenders, metal and plastic ",51-4032,-0.7598132,exact_6digit
+8000,"Grinding, lapping, polishing, and buffing machine tool setters, operators, and tenders, metal and plastic",51-4033,-0.9901662,exact_6digit
+8010,"Lathe and turning machine tool setters, operators, and tenders, metal and plastic",51-4034,-1.06734,exact_6digit
+8020,"Milling and planing machine setters, operators, and tenders, metal and plastic",51-4035,-0.8703219,exact_6digit
+8030,Machinists,51-4041,-0.8675535,exact_6digit
+8040,"Metal furnace operators, tenders, pourers, and casters",51-4050,-1.0883025,broad_5digit
+8060,"Model makers and patternmakers, metal and plastic",51-4060,-0.6776654,broad_5digit
+8100,"Molders and molding machine setters, operators, and tenders, metal and plastic",51-4070,-1.443244,broad_5digit
+8120,"Multiple machine tool setters, operators, and tenders, metal and plastic ",51-4081,-0.74266,exact_6digit
+8130,Tool and die makers,51-4111,-0.5317897,exact_6digit
+8140,"Welding, soldering, and brazing workers",51-4120,-1.1000035000000001,broad_5digit
+8150,"Heat treating equipment setters, operators, and tenders, metal and plastic",51-4191,-1.092486,exact_6digit
+8160,"Layout workers, metal and plastic",51-4192,-0.7221353,exact_6digit
+8200,"Plating and coating machine setters, operators, and tenders, metal and plastic",51-4193,-0.8999876,exact_6digit
+8210,"Tool grinders, filers, and sharpeners",51-4194,-0.8809238,exact_6digit
+8220,"Metal workers and plastic workers, all other",51-4199,-0.898883175,broad_5digit
+8250,Prepress technicians and workers,51-5111,0.4107973,exact_6digit
+8255,Printing press operators,51-5112,-0.7093881,exact_6digit
+8256,Print binding and finishing workers,51-5113,-0.9062089,exact_6digit
+8300,Laundry and dry-cleaning workers,51-6011,-1.054399,exact_6digit
+8310,"Pressers, textile, garment, and related materials",51-6021,-1.950063,exact_6digit
+8320,Sewing machine operators,51-6031,-0.9639661,exact_6digit
+8330,Shoe and leather workers and repairers,51-6041,-0.990912,exact_6digit
+8340,Shoe machine operators and tenders,51-6042,-1.029855,exact_6digit
+8350,"Tailors, dressmakers, and sewers",51-6050,-0.5146242999999999,broad_5digit
+8360,Textile bleaching and dyeing machine operators and tenders,51-6061,-0.8609312,exact_6digit
+8400,"Textile cutting machine setters, operators, and tenders",51-6062,-1.022949,exact_6digit
+8410,"Textile knitting and weaving machine setters, operators, and tenders",51-6063,-1.241662,exact_6digit
+8420,"Textile winding, twisting, and drawing out machine setters, operators, and tenders",51-6064,-1.392929,exact_6digit
+8430,"Extruding and forming machine setters, operators, and tenders, synthetic and glass fibers",51-6091,-0.8596925,exact_6digit
+8440,Fabric and apparel patternmakers,51-6092,-0.0831096,exact_6digit
+8450,Upholsterers,51-6093,-1.313735,exact_6digit
+8460,"Textile, apparel, and furnishings workers, all other",51-6099,-0.7521790333333334,broad_5digit
+8500,Cabinetmakers and bench carpenters,51-7011,-1.327489,exact_6digit
+8510,Furniture finishers,51-7021,-1.197727,exact_6digit
+8520,"Model makers and patternmakers, wood",51-7030,-0.8928919500000001,broad_5digit
+8530,"Sawing machine setters, operators, and tenders, wood",51-7041,-1.165031,exact_6digit
+8540,"Woodworking machine setters, operators, and tenders, except sawing",51-7042,-1.130357,exact_6digit
+8550,"Woodworkers, all other",51-7099,-1.1010646499999999,minor_4digit
+8600,"Power plant operators, distributors, and dispatchers",51-8010,0.30782456666666674,broad_5digit
+8610,Stationary engineers and boiler operators,51-8021,-0.5032496,exact_6digit
+8620,Water and wastewater treatment plant and system operators,51-8031,-0.44501,exact_6digit
+8630,Miscellaneous plant and system operators,51-8090,-0.43040277499999996,broad_5digit
+8640,"Chemical processing machine setters, operators, and tenders",51-9010,-0.72471755,broad_5digit
+8650,"Crushing, grinding, polishing, mixing, and blending workers",51-9020,-1.0032213333333333,broad_5digit
+8710,Cutting workers,51-9030,-1.01363295,broad_5digit
+8720,"Extruding, forming, pressing, and compacting machine setters, operators, and tenders",51-9041,-1.042151,exact_6digit
+8730,"Furnace, kiln, oven, drier, and kettle operators and tenders",51-9051,-0.9582346,exact_6digit
+8740,"Inspectors, testers, sorters, samplers, and weighers",51-9061,-0.0293395,exact_6digit
+8750,Jewelers and precious stone and metal workers,51-9071,-0.1560197,exact_6digit
+8760,"Medical, dental, and ophthalmic laboratory technicians",51-9080,-0.3634363666666667,broad_5digit
+8800,Packaging and filling machine operators and tenders,51-9111,-0.978608,exact_6digit
+8810,Painting workers,51-9120,-1.1798142333333332,broad_5digit
+8830,Photographic process workers and processing machine operators,51-9151,-0.3615806,exact_6digit
+8840,Semiconductor processors,51-9141,-0.6372312,exact_6digit
+8850,Adhesive bonding machine operators and tenders,51-9191,-1.311418,exact_6digit
+8860,"Cleaning, washing, and metal pickling equipment operators and tenders",51-9192,-1.141885,exact_6digit
+8900,Cooling and freezing equipment operators and tenders,51-9193,-0.9604952,exact_6digit
+8910,Etchers and engravers,51-9194,-0.6395226,exact_6digit
+8920,"Molders, shapers, and casters, except metal and plastic",51-9195,-1.183408,exact_6digit
+8930,"Paper goods machine setters, operators, and tenders",51-9196,-0.8740445,exact_6digit
+8940,Tire builders,51-9197,-1.610915,exact_6digit
+8950,Helpers--production workers,51-9198,-1.411304,exact_6digit
+8965,"Production workers, all other",51-9199,-1.290964,exact_6digit
+9000,Supervisors of transportation and material moving workers,53-1000,-0.14884416666666667,minor_4digit
+9030,Aircraft pilots and flight engineers,53-2010,-0.1943979,broad_5digit
+9040,Air traffic controllers and airfield operations specialists,53-2020,0.8186859,broad_5digit
+9050,Flight attendants,53-2031,-0.7621183,exact_6digit
+9110,"Ambulance drivers and attendants, except emergency medical technicians",53-3011,-0.8298703,exact_6digit
+9120,Bus drivers,53-3020,-0.4515788,broad_5digit
+9130,Driver/sales workers and truck drivers,53-3030,-0.9996222333333332,broad_5digit
+9140,Taxi drivers and chauffeurs,53-3041,-0.6322603,exact_6digit
+9150,"Motor vehicle operators, all other",53-3099,-0.7663078428571427,minor_4digit
+9200,Locomotive engineers and operators,53-4010,-0.7003006666666666,broad_5digit
+9230,"Railroad brake, signal, and switch operators",53-4021,-1.217647,exact_6digit
+9240,Railroad conductors and yardmasters,53-4031,-0.4662731,exact_6digit
+9260,"Subway, streetcar, and other rail transportation workers",53-40XX,-0.7333941666666667,minor_4digit
+9300,Sailors and marine oilers,53-5011,-1.150001,exact_6digit
+9310,Ship and boat captains and operators,53-5020,-0.6576527,broad_5digit
+9330,Ship engineers,53-5031,-0.5264951,exact_6digit
+9340,Bridge and lock tenders,53-6011,-0.6322159,exact_6digit
+9350,Parking lot attendants,53-6021,-0.8353891,exact_6digit
+9360,Automotive and watercraft service attendants   ,53-6031,-1.221489,exact_6digit
+9410,Transportation inspectors,53-6051,-0.18376,exact_6digit
+9415,"Transportation attendants, except flight attendants",53-6061,-0.3752249,exact_6digit
+9420,Other transportation workers ,53-60XX,-0.47474861666666673,minor_4digit
+9500,Conveyor operators and tenders,53-7011,-0.7554432,exact_6digit
+9510,Crane and tower operators,53-7021,-1.030619,exact_6digit
+9520,"Dredge, excavating, and loading machine operators",53-7030,-1.1412306666666667,broad_5digit
+9560,Hoist and winch operators,53-7041,-0.9781997,exact_6digit
+9600,Industrial truck and tractor operators,53-7051,-1.39869,exact_6digit
+9610,Cleaners of vehicles and equipment,53-7061,-1.629897,exact_6digit
+9620,"Laborers and freight, stock, and material movers, hand",53-7062,-1.709183,exact_6digit
+9630,Machine feeders and offbearers,53-7063,-1.037413,exact_6digit
+9640,"Packers and packagers, hand",53-7064,-1.51362,exact_6digit
+9650,Pumping station operators,53-7070,-0.8748296333333334,broad_5digit
+9720,Refuse and recyclable material collectors,53-7081,-1.283373,exact_6digit
+9730,Mine shuttle car operators,53-7111,-1.351998,exact_6digit
+9740,"Tank car, truck, and ship loaders",53-7121,-1.38776,exact_6digit
+9750,"Material moving workers, all other",53-7199,-1.369879,minor_4digit
+9800,Military officer special and tactical operations leaders,55-1010,,unmatched
+9810,First-line enlisted military supervisors,55-2010,,unmatched
+9820,Military enlisted tactical operations and air/weapons specialists and crew members,55-3010,,unmatched
+9830,"Military, rank not specified",none,,unmatched
+9920,"Unemployed, with no work experience in the last 5 years or earlier or never worked",none,,unmatched

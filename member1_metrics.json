@@ -1,0 +1,270 @@
+{
+  "raw_rows": 14107713,
+  "raw_columns": 27,
+  "raw_partitions": 16,
+  "raw_file_size_mb": 316.1,
+  "exact_duplicates_before": 0,
+  "invalid_and_special_counts": {
+    "invalid_month": 0,
+    "invalid_age": 0,
+    "ahrsworkt_niu_999": 7687039,
+    "ahrsworkt_gt_168": 90,
+    "earnweek_niu_9999": 8988502,
+    "hourwage_niu_999": 9445580,
+    "occ2010_niu_9999": 7082212,
+    "educ_niu_missing": 2476754
+  },
+  "iqr_analysis": [
+    {
+      "variable": "EARNWEEK_CLEAN",
+      "valid_count": 1074263,
+      "Q1": 500.0,
+      "median": 807.0,
+      "Q3": 1346.15,
+      "IQR": 846.15,
+      "lower_bound": -769.225,
+      "upper_bound": 2615.375,
+      "outlier_count": 62890,
+      "outlier_pct": 5.854,
+      "mean_with_outliers": 1016.2842,
+      "std_with_outliers": 715.5837,
+      "mean_without_outliers": 901.594,
+      "std_without_outliers": 564.7817
+    },
+    {
+      "variable": "AHRSWORKT_CLEAN",
+      "valid_count": 6420674,
+      "Q1": 35.0,
+      "median": 40.0,
+      "Q3": 40.0,
+      "IQR": 5.0,
+      "lower_bound": 27.5,
+      "upper_bound": 47.5,
+      "outlier_count": 2110779,
+      "outlier_pct": 32.875,
+      "mean_with_outliers": 38.5627,
+      "std_with_outliers": 13.0404,
+      "mean_without_outliers": 39.0294,
+      "std_without_outliers": 3.558
+    },
+    {
+      "variable": "HOURWAGE_CLEAN",
+      "valid_count": 617185,
+      "Q1": 12.0,
+      "median": 16.0,
+      "Q3": 22.0,
+      "IQR": 10.0,
+      "lower_bound": -3.0,
+      "upper_bound": 37.0,
+      "outlier_count": 37528,
+      "outlier_pct": 6.081,
+      "mean_with_outliers": 18.8645,
+      "std_with_outliers": 10.7055,
+      "mean_without_outliers": 16.8667,
+      "std_without_outliers": 6.7948
+    }
+  ],
+  "aioe_tertiles": {
+    "t1_33pct": -0.488687,
+    "t2_67pct": 0.943117
+  },
+  "join_validation": {
+    "rows_before_join": 14107713,
+    "rows_after_join": 14107713,
+    "records_with_occ2010": 7025501,
+    "records_matched_aioe": 7024587,
+    "occ_match_rate_pct": 99.987,
+    "employed_total": 6673066,
+    "employed_matched_aioe": 6673066,
+    "employed_match_rate_pct": 100.0
+  },
+  "final_critical_nulls": {
+    "YEAR": 0,
+    "MONTH": 0,
+    "MONTH_DATE": 0,
+    "OCC2010_CLEAN": 7082212,
+    "IND": 0,
+    "WTFINL": 0,
+    "AI_EXPOSURE_SCORE": 7083126
+  },
+  "final_saved_rows": 14107713,
+  "final_saved_columns": 44,
+  "final_schema": [
+    [
+      "OCC2010_CLEAN",
+      "IntegerType()"
+    ],
+    [
+      "YEAR",
+      "IntegerType()"
+    ],
+    [
+      "SERIAL",
+      "IntegerType()"
+    ],
+    [
+      "MONTH",
+      "IntegerType()"
+    ],
+    [
+      "HWTFINL",
+      "DoubleType()"
+    ],
+    [
+      "CPSID",
+      "LongType()"
+    ],
+    [
+      "ASECFLAG",
+      "IntegerType()"
+    ],
+    [
+      "STATEFIP",
+      "IntegerType()"
+    ],
+    [
+      "PERNUM",
+      "IntegerType()"
+    ],
+    [
+      "WTFINL",
+      "DoubleType()"
+    ],
+    [
+      "CPSIDP",
+      "LongType()"
+    ],
+    [
+      "CPSIDV",
+      "LongType()"
+    ],
+    [
+      "AGE",
+      "IntegerType()"
+    ],
+    [
+      "SEX",
+      "IntegerType()"
+    ],
+    [
+      "RACE",
+      "IntegerType()"
+    ],
+    [
+      "HISPAN",
+      "IntegerType()"
+    ],
+    [
+      "EMPSTAT",
+      "IntegerType()"
+    ],
+    [
+      "LABFORCE",
+      "IntegerType()"
+    ],
+    [
+      "OCC2010",
+      "IntegerType()"
+    ],
+    [
+      "IND",
+      "IntegerType()"
+    ],
+    [
+      "CLASSWKR",
+      "IntegerType()"
+    ],
+    [
+      "AHRSWORKT",
+      "IntegerType()"
+    ],
+    [
+      "EDUC",
+      "IntegerType()"
+    ],
+    [
+      "EARNWT",
+      "DoubleType()"
+    ],
+    [
+      "HOURWAGE",
+      "DoubleType()"
+    ],
+    [
+      "PAIDHOUR",
+      "IntegerType()"
+    ],
+    [
+      "EARNWEEK",
+      "DoubleType()"
+    ],
+    [
+      "ELIGORG",
+      "IntegerType()"
+    ],
+    [
+      "AHRSWORKT_CLEAN",
+      "IntegerType()"
+    ],
+    [
+      "EARNWEEK_CLEAN",
+      "DoubleType()"
+    ],
+    [
+      "HOURWAGE_CLEAN",
+      "DoubleType()"
+    ],
+    [
+      "EDUC_CLEAN",
+      "IntegerType()"
+    ],
+    [
+      "IS_EARNWEEK_IQR_OUTLIER",
+      "IntegerType()"
+    ],
+    [
+      "IS_AHRSWORKT_IQR_OUTLIER",
+      "IntegerType()"
+    ],
+    [
+      "MONTH_DATE",
+      "DateType()"
+    ],
+    [
+      "EMPLOYMENT_GROUP",
+      "StringType()"
+    ],
+    [
+      "AGE_GROUP",
+      "StringType()"
+    ],
+    [
+      "IS_WORKING_AGE",
+      "IntegerType()"
+    ],
+    [
+      "EDUC_GROUP",
+      "StringType()"
+    ],
+    [
+      "OCC2010_TITLE",
+      "StringType()"
+    ],
+    [
+      "SOC_2010",
+      "StringType()"
+    ],
+    [
+      "AI_EXPOSURE_SCORE",
+      "DoubleType()"
+    ],
+    [
+      "AIOE_MATCH_LEVEL",
+      "StringType()"
+    ],
+    [
+      "AI_EXPOSURE_CATEGORY",
+      "StringType()"
+    ]
+  ]
+}
