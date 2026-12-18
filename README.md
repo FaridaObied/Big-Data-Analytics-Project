@@ -121,7 +121,3 @@ WORKFORCE-2030/
 ## Expected Outcomes
 
 The project aims to provide a structured view of how AI exposure relates to different dimensions of the U.S. labor market. Through large-scale data analysis and occupational clustering, it seeks to identify patterns, differences, and potential areas of labor-market transformation.
-
-## Team
-
-Developed as part of the Big Data Analytics course at the Arab Academy for Science, Technology & Maritime Transport (
